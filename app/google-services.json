@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137660509496",
+    "project_id": "fir-crud-7fb2c",
+    "storage_bucket": "fir-crud-7fb2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137660509496:android:9c18a5debe3439c85125cd",
+        "android_client_info": {
+          "package_name": "com.walmart.labs.firebasepractice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAigE1etU8K_bnWK91uroyL-k3xHeXMHFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
